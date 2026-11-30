@@ -12,7 +12,7 @@
 
 *“Spektrumun ruhu, Arat'nın değişkenliğiyle birleşiyor. Tespit edilemeyen, aldatan ve hükmeden bir güç.”*
 
-[MANIFESTO](MANIFESTO.md) | [AI PLANI](YAPAY_ZEKA_PLANI.md) | [Geliştirici Rehberi](DEVELOPER.md) | [Şartname Özeti](YARISMA_SARTNAMESI_DETAYLARI.md)
+[TAKIM REHBERİ](TAKIM_CALISMA_REHBERI.md) | [6 HAFTALIK PLAN](6_haftalik_plan.csv) | [AI PLANI](YAPAY_ZEKA_PLANI.md) | [Geliştirici Rehberi](DEVELOPER.md) | [Şartname Özeti](YARISMA_SARTNAMESI_DETAYLARI.md)
 
 </div>
 
@@ -21,6 +21,22 @@
 ## 📖 Proje Hakkında
 
 **Arat OMEGA**, TEKNOFEST 2026 Elektronik Harp Yarışması için özel olarak tasarlanmış, milli imkanlarla geliştirilen bir **Bilişsel Elektronik Harp (Cognitive EW)** suite'idir. İsim babası olan Türk mitolojisindeki kılık değiştiren, yanıltıcı güç "Arat" gibi, sistemimiz de elektromanyetik spektrumda değişkenlik göstererek düşman radarlarını ve haberleşme ağlarını otonom olarak manipüle eder.
+
+---
+
+## 👥 Takım Organizasyonu & Çalışma Planı
+
+Projemiz TEKNOFEST 2026 Elektronik Harp yarışması kapsamında 4 kişilik uzman ekip tarafından geliştirilmektedir:
+
+| Ekip | Üye | Temel Odak Alanı | 6 Haftalık Hedef |
+| :--- | :--- | :--- | :--- |
+| **Elektronik Destek (ED)** | **Bahattin** (Kaptan) | AI Modülasyon Sınıflandırma (1D/2D CNN) & MUSIC Yön Bulma (DF) | ED Entegrasyonu & Karar Motoru |
+| **Elektronik Destek (ED)** | **Berin** | TDOA / AOA Çoklu İstasyon Konum Belirleme & Zaman Senkronizasyonu | 2D/3D Taktik Hedef Kestirimi |
+| **Elektronik Taarruz (ET)** | **Egehan** | Geniş Bant Spektrum Tarama, Sürekli/Arabakışlı Karıştırma (RF PA) | Karıştırma Algoritmaları & SWaP |
+| **Elektronik Taarruz (ET)** | **İrem** | Telsiz Demodülasyonu, Analog Telsiz Aldatma & GNSS/GPS Spoofing | Telsiz & GPS Aldatma Simülasyonu |
+
+> 📌 **Takım Çalışma Rehberi:** GitHub kullanımı, branch kuralları ve bireysel klasörler için **[TAKIM_CALISMA_REHBERI.md](TAKIM_CALISMA_REHBERI.md)** dokümanını inceleyiniz.  
+> 📊 **Haftalık Plan Dosyaları:** [6_haftalik_plan.csv](6_haftalik_plan.csv) | [gorev_dagilimi.csv](gorev_dagilimi.csv)
 
 ---
 

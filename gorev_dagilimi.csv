@@ -1,0 +1,5 @@
+﻿Ekipler,Kişiler,Araştırılan Konu (ED),İlgili Kişi,Araştırılan Konu (ET),İlgili Kişi
+DESTEK,Bahattin,Yapay Zeka Modülasyon Sınıflandırma (CNN/ResNet) & DF (MUSIC Algoritması),Bahattin,Bilişsel Karıştırma (DQN) & Arabakışlı (Look-through) Karıştırma,Bahattin
+DESTEK,Berin,Çoklu İstasyon TDOA/AOA Konum Belirleme & GPS/PPS Zaman Senkronizasyonu,Berin,GNSS/GPS Aldatma (GPS L1/L2 Spoofing & Efemeris Üretimi),Berin
+TAARRUZ,Egehan,Geniş Bant Spektrum Tarama & CFAR ile Sinyal Tespiti,Egehan,Sürekli Karıştırma (Spot/Sweep/Baraj) & RF PA Güç/Termal Yönetimi,Egehan
+TAARRUZ,İrem,Sinyal Dinleme/Demodülasyon (AM/FM/NBFM) & PDW Analizi,İrem,Analog Telsiz Aldatma (Capture Effect & Sentetik Ses Enjeksiyonu),İrem
