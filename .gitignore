@@ -38,6 +38,8 @@ Thumbs.db
 *.jpg
 !assets/*.png
 !assets/*.jpg
+!assets/team/*.png
+!assets/team/*.jpg
 !docs/**/*.png
 !docs/**/*.jpg
 *.pdf
