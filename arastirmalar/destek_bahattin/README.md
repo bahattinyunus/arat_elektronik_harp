@@ -1,7 +1,7 @@
 # 🧠 Bahattin — Üye Dosyası & Araştırma Merkezi
 
-* **Ekip:** Elektronik Destek (DESTEK / ED) — **Takım Kaptanı**
-* **Unvan:** Yapay Zeka, Bilişsel Karar & Yön Bulma (DF) Lideri
+* **Ekip:** Elektronik Destek (DESTEK / ED) — **Üye**
+* **Odak Alanı:** Yapay Zeka, Bilişsel Karar & Yön Bulma (DF)
 * **Yedek Sorumluluk:** Berin (`TDOA/AOA` füzyon & Taktik UI) ve Egehan (`ED-01` spektrum tespit / `DRFM` entegrasyonu)
 
 ---

@@ -120,7 +120,7 @@ def generate_ed_squad():
 
     ax3.text(0.5, 0.92, "ED ALT EKİP KPI & MODÜLLER", color=BORDER_CYAN, fontsize=11.5, fontweight="bold", ha="center")
     items = [
-        ("BAHATTİN — Takım Kaptanı / AI & DF", AMBER, [
+        ("BAHATTİN — Üye / AI & DF", AMBER, [
             "• Modüller: models.py, dl_classifier.py,",
             "  adss.py, autonomy_manager.py, lpi_detector.py",
             "• AI Hedef: >%98 AMC (1D-ResNet + Spec)",
@@ -269,7 +269,7 @@ def generate_6week_roadmap():
         ax.text(x0 + 0.45, 3.98, ws, color=TEXT_MUTED, fontsize=8.3, ha="center")
 
     members = [
-        ("BAHATTİN\n(ED / Kaptan)", BORDER_CYAN, 3.35, [
+        ("BAHATTİN\n(ED / Üye)", BORDER_CYAN, 3.35, [
             "SDR & IQ\nModülasyonlar",
             "GNU Radio &\nGQRX Akışı",
             "8-Vivaldi &\nMUSIC < 3°",

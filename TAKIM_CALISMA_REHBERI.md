@@ -8,10 +8,10 @@ Hoş geldiniz takım! Bu rehber, **TEKNOFEST 2026 Elektronik Harp** yarışması
 
 | Ekip | Üye | Temel Odak Alanı | Kişisel Klasör |
 | :--- | :--- | :--- | :--- |
-| **Elektronik Destek (ED)** | **Bahattin** *(Takım Kaptanı)* | AI Modülasyon Sınıflandırma (CNN), MUSIC DF & Bilişsel Karar (ADSS) | [destek_bahattin/](arastirmalar/destek_bahattin/README.md) |
-| **Elektronik Destek (ED)** | **Berin** | TDOA / AOA Çoklu İstasyon Konum Belirleme, GPS/PPS & GNSS Spoofing | [destek_berin/](arastirmalar/destek_berin/README.md) |
-| **Elektronik Taarruz (ET)** | **Egehan** | Geniş Bant Spektrum Tarama, Sürekli/Arabakışlı Karıştırma & RF PA/SWaP | [taarruz_egehan/](arastirmalar/taarruz_egehan/README.md) |
-| **Elektronik Taarruz (ET)** | **İrem** | Telsiz Demodülasyonu (NBFM/WAV), Analog Telsiz Aldatma & DRFM Desteği | [taarruz_irem/](arastirmalar/taarruz_irem/README.md) |
+| **Elektronik Destek (ED)** | **Bahattin** *(Üye)* | AI Modülasyon Sınıflandırma (CNN), MUSIC DF & Bilişsel Karar (ADSS) | [destek_bahattin/](arastirmalar/destek_bahattin/README.md) |
+| **Elektronik Destek (ED)** | **Berin** *(Üye)* | TDOA / AOA Çoklu İstasyon Konum Belirleme, GPS/PPS & GNSS Spoofing | [destek_berin/](arastirmalar/destek_berin/README.md) |
+| **Elektronik Taarruz (ET)** | **Egehan** *(Üye)* | Geniş Bant Spektrum Tarama, Sürekli/Arabakışlı Karıştırma & RF PA/SWaP | [taarruz_egehan/](arastirmalar/taarruz_egehan/README.md) |
+| **Elektronik Taarruz (ET)** | **İrem** *(Üye)* | Telsiz Demodülasyonu (NBFM/WAV), Analog Telsiz Aldatma & DRFM Desteği | [taarruz_irem/](arastirmalar/taarruz_irem/README.md) |
 
 ---
 
@@ -28,7 +28,7 @@ Her klasörün bir **Birincil Sahibi (Primary Owner)** ve bir **İnceleyicisi (R
 | `src/dashboard/*` | **Bahattin** | **Berin** | `app.py` (Flask Web GUI) ve `cli_dashboard.py` (Sahra CLI arayüzü) |
 | `tests/*` | **Bahattin** | **Berin** | `test_almasta.py`, `test_suite.py`, `test_comprehensive.py` |
 | `docs/*` | **Bahattin** | **İrem** | Şartname özetleri, plan CSV'leri ve takım dokümanları |
-| `arastirmalar/*` | **İlgili Üye** | **Bahattin** + Eş Ekip Üyesi | `destek_bahattin/`, `destek_berin/`, `taarruz_egehan/`, `taarruz_irem/` (`HaftaN_...md`) |
+| `arastirmalar/*` | **İlgili Üye** | Eş Ekip Üyesi (Peer Review) | `destek_bahattin/`, `destek_berin/`, `taarruz_egehan/`, `taarruz_irem/` (`HaftaN_...md`) |
 
 ---
 
@@ -89,7 +89,7 @@ GitHub sayfasında **"Compare & pull request"** butonuna tıklayarak `main` dal�
 - [ ] Notlar kendi `arastirmalar/` klasörüne ve `HaftaX_Konu_Adi.md` isimlendirmesine uygun eklendi.
 - [ ] **Zorunlu Self-Test Kapısı:** `python src/verify_eh.py` çalıştırıldı ve tüm aşamalar `[PASS]` verdi.
 - [ ] **Otomatik Testler:** `pytest tests/ -v` ve `python -m unittest tests/test_suite.py` hatasız geçti.
-- [ ] İlgili modül **Reviewer**'ı ve Kaptan (**Bahattin**) PR'ı onayladı.
+- [ ] İlgili modül **Reviewer**'ı (Peer Review) PR'ı inceleyip onayladı.
 
 ---
 
@@ -107,4 +107,4 @@ GitHub sayfasında **"Compare & pull request"** butonuna tıklayarak `main` dal�
 
 1. **Kendi Klasörünüzü Kullanın:** Notlarınızı ve araştırmalarınızı `arastirmalar/` altındaki kendi adınıza ait klasöre kaydedin; böylece merge çakışması yaşanmaz.
 2. **Test Kapısını Atlamayın:** Kod değişikliği içeren her PR öncesi `python src/verify_eh.py` çalıştırmayı unutmayın.
-3. **Takıldığınızda Çekinmeyin:** Kod çalıştırmada, Git komutlarında veya RF/DSP kavramlarında takıldığınız an WhatsApp / Discord grubundan kaptana ve ekibe yazın!
+3. **Takıldığınızda Çekinmeyin:** Kod çalıştırmada, Git komutlarında veya RF/DSP kavramlarında takıldığınız an WhatsApp / Discord grubundan takım arkadaşlarınıza yazın!

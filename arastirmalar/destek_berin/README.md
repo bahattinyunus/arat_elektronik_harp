@@ -2,7 +2,7 @@
 
 * **Ekip:** Elektronik Destek (DESTEK / ED)
 * **Unvan:** Konumlandırma, TDOA/AOA Geolocation & GNSS Spoofing Uzmanı
-* **Yedek Sorumluluk:** İrem (`ET-04` GNSS Spoofing) ve Bahattin (MUSIC DF / Kaptanlık koordinasyonu)
+* **Yedek Sorumluluk:** İrem (`ET-04` GNSS Spoofing) ve Bahattin (MUSIC DF / Sistem entegrasyonu)
 
 ---
 
