@@ -320,3 +320,7 @@ Bu proje [MIT Lisansı](LICENSE) kapsamında açık kaynak olarak geliştirilmek
 **Arat Takımı — TEKNOFEST 2026**
 
 </div>
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
